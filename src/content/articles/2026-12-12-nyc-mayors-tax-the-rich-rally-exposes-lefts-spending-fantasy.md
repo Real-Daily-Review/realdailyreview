@@ -1,25 +1,26 @@
 ---
 title: NYC Mayor's 'Tax the Rich' Rally Exposes Left's Spending Fantasy
 description: >-
-  New York City Mayor Zohran Mamdani's tax-hike rally reveals the left's
-  unsustainable promises. Conservatives warn Colorado could follow suit.
-pubDate: '2026-12-12T00:43:20.169Z'
+  Zohran Mamdani's Brooklyn rally promises free services funded by taxing the
+  wealthy. Conservatives warn Colorado voters: demand real numbers before
+  backing similar schemes.
+pubDate: '2026-12-12T11:41:02.394Z'
 section: national
 tags:
-  - tax-policy
-  - progressive-spending
-  - economic-freedom
-  - colorado-politics
+  - taxes
+  - government-spending
+  - progressive-policy
+  - colorado-economy
 perspectives:
   - label: Conservatives
     summary: >-
-      Tax-the-rich schemes are economically destructive theater that promise
-      free services but inevitably expand taxes downward, hitting middle-class
-      earners and small businesses.
-  - label: The Left
+      Tax hikes on high earners drive wealth away, shrink the tax base, and fund
+      bloated government. Prosperity comes from lower taxes and free markets,
+      not class-warfare rhetoric.
+  - label: Progressives
     summary: >-
-      Progressive taxation funds essential services and reduces inequality;
-      Mamdani's rally mobilizes grassroots support for wealth redistribution.
+      Taxing the wealthy funds essential services like childcare and transit,
+      reducing inequality and improving quality of life for working families.
 sources:
   - title: 'The Week: Mamdani vs. NR Plus: AOC makes her move'
     url: 'https://www.nationalreview.com/article/the-week-mamdani-vs-nr'
@@ -35,14 +36,14 @@ sources:
 aiGenerated: true
 draft: false
 ---
-# NYC Mayor's 'Tax the Rich' Rally Shows the Left's True Playbook—and Colorado Should Take Note
+# NYC Mayor's 'Tax the Rich' Rally Exposes the Left's Spending Shell Game
 
-New York City Mayor Zohran Mamdani held a "tax the rich" rally in Brooklyn this week, complete with promises of free childcare and fast buses—funded by soaking high earners. But conservatives see the stunt for what it is: a masterclass in progressive bait-and-switch.
+New York City Mayor Zohran Mamdani's December rally promising free childcare and transit if the city "taxes the rich" is a textbook example of progressive fantasy economics—and a warning for Colorado taxpayers watching similar schemes take root locally.
 
-The Washington Examiner notes the irony: while attendees chanted slogans outside, the popcorn inside the venue came with a price tag. That disconnect captures the left's core problem, conservatives argue. Democrats promise free services funded by taxing "the rich," but those policies inevitably expand the tax base downward, hitting middle-class earners and small-business owners who fuel economic growth.
+At Brooklyn's Kings Theatre, Mamdani's campaign offered voters free services while charging admission for popcorn, according to the Washington Examiner. The contradiction is telling: progressives demand government "invest" in services funded by soaking high earners, yet never address whether those taxes will actually cover the bills or simply fuel more government bloat.
 
-Republicans counter that Mamdani's approach mirrors failed progressive experiments: unsustainable spending promises, class-warfare rhetoric, and the fantasy that you can fund a welfare state by taxing a narrow slice of earners. National Review and the Examiner both highlight how such rallies whip up anti-wealth sentiment without addressing the math—or the economic damage.
+Conservatives argue that Mamdani's pitch—like similar tax-hike proposals in Colorado—ignores basic math. High earners already pay the bulk of income taxes. Raising rates further drives wealth and jobs elsewhere, shrinking the tax base. Meanwhile, government spending on "free" services balloons without accountability.
 
-**The Colorado angle:** As Denver and Boulder lean further left, similar "tax the rich" schemes could gain traction here. Colorado's energy sector, agriculture, and small-business owners should watch whether state Democrats adopt Mamdani's playbook.
+The National Review notes the rally echoed AOC-style populism: class-warfare rhetoric masquerading as economic policy. Republicans counter that prosperity comes from lower taxes, fewer regulations, and competitive markets—not redistributionist rallies.
 
-Conservatives and taxpayers need to track whether Colorado Democrats push comparable tax-hike proposals in the 2025 legislative session.
+For Colorado, the lesson is clear: watch for similar "tax the rich" ballot measures or legislative pushes from Democrats in Denver. They'll promise free services. Taxpayers should demand honest cost estimates and proof that government can deliver on its promises before voting to fund another experiment in progressive spending.
