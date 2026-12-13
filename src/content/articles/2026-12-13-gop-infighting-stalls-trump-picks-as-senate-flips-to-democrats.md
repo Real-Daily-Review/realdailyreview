@@ -1,10 +1,10 @@
 ---
 title: GOP Infighting Stalls Trump Picks as Senate Flips to Democrats
 description: >-
-  Republican senators block Trump diplomatic nominees amid party divisions as
-  Democrats prepare to take Senate majority. Colorado Democrats stay silent on
+  Republican senators block Trump diplomatic nominees as Democrats prepare to
+  take Senate control. Colorado's Bennet and Hickenlooper stay silent on
   leadership.
-pubDate: '2026-12-13T14:34:32.251Z'
+pubDate: '2026-12-13T18:11:32.874Z'
 section: national
 tags:
   - senate
@@ -14,12 +14,14 @@ tags:
 perspectives:
   - label: Republicans
     summary: >-
-      Party unity needed to confirm Trump's diplomatic picks before Democratic
-      majority takes over; internal GOP disputes weaken incoming administration.
+      GOP senators should unite behind Thune's fast-track plan to confirm
+      Trump's 103 nominees before Democrats take the majority and block key
+      appointments.
   - label: Democrats
     summary: >-
-      Incoming majority will scrutinize and likely obstruct Trump appointees;
-      leadership contest reflects party divisions on strategy.
+      Internal leadership contest between Schumer and Van Hollen reflects debate
+      over party direction as Senate minority; Colorado senators weighing
+      political positioning.
 sources:
   - title: >-
       Outgoing GOP senators jeopardize key Trump diplomatic picks as Dem
@@ -38,14 +40,12 @@ draft: false
 ---
 # GOP Infighting Threatens Trump Picks as Senate Flips
 
-Outgoing Republican senators are sabotaging Donald Trump's diplomatic nominees just as Democrats prepare to take the Senate majority, undermining the incoming administration's ability to staff key positions.
+Outgoing Republican senators are sabotaging President Trump's diplomatic nominees just as Democrats prepare to seize the Senate majority, undermining the administration's ability to staff critical posts before the power shift.
 
-Senate Majority Leader John Thune's plan to fast-track confirmation of 103 Trump nominees faces GOP defections, with Wesley Hunt's bid for Saudi Arabia envoy stalling amid internal Republican squabbling (Fox News). The timing couldn't be worse: with Democrats poised to control the chamber, every confirmation vote matters.
+Senate Majority Leader John Thune's plan to fast-track confirmation of 103 Trump nominees faces rebellion from GOP members, with Wesley Hunt's Saudi Arabia envoy nomination stalling amid internal party divisions (Fox News). The timing is brutal: Republicans are losing the chamber, and every day of delay means fewer Trump appointees locked in before Democrats take control.
 
-**The conservative case:** Republicans argue that party unity during the transition is essential. Blocking Trump's picks—especially on foreign policy—weakens America's diplomatic posture and hands Democrats leverage to obstruct the new administration's agenda. Senators should prioritize confirming qualified nominees over internal disputes.
+Meanwhile, Colorado's Democratic senators—Michael Bennet and John Hickenlooper—are staying mum on whether they'll back Chuck Schumer for Senate Democratic leader as he fends off a challenge from Maryland's Chris Van Hollen (Denver Post). Their silence suggests internal calculation about which way the wind blows in a narrowing Democratic caucus.
 
-**Democrats' position:** The incoming Democratic majority will likely slow or block remaining Trump appointees, using Senate rules to demand extensive vetting and floor debate.
+**The Colorado angle:** Bennet and Hickenlooper's refusal to commit publicly signals they're hedging bets in a weakened Democratic position. Conservatives should watch whether Colorado's senators prioritize party loyalty or actually represent Colorado interests when Trump's energy, water, and Second Amendment policies come before the Senate.
 
-Meanwhile, Colorado's two Democratic senators—Michael Bennet and John Hickenlooper—remain coy about whether they'll back Chuck Schumer for Senate minority leader, as Schumer fends off a challenge from Maryland's Chris Van Hollen (Denver Post). Their silence suggests potential fractures in Democratic ranks, though neither has publicly committed.
-
-**Watch next:** Whether Thune can restore GOP discipline before the new Congress convenes, and whether Colorado Democrats' leadership silence signals broader party divisions.
+**Watch:** Whether Thune can restore GOP discipline to confirm Trump's team before Democrats take over—and how Bennet and Hickenlooper vote on Trump's most consequential cabinet picks.
