@@ -1,0 +1,10 @@
+{
+  "trigger": "schedule",
+  "ref": "refs/heads/main",
+  "actor": "RyanLyk",
+  "run_id": "50504889133",
+  "started_at": "2026-11-12T16:39:01Z",
+  "completed_at": "2026-12-19T15:28:46Z",
+  "job_status": "failure",
+  "articles_added": 0
+}
