@@ -1,28 +1,25 @@
 ---
 title: China Threatens Rare Earth Cutoff as U.S. Tightens Chip Controls
 description: >-
-  Beijing retaliates against U.S. semiconductor export restrictions by
-  threatening rare earth ban. China controls 91% of global refining. Colorado's
-  mining potential faces regulatory delays.
-pubDate: '2026-12-25T00:00:05.341Z'
+  Beijing signals rare earth export ban after Congress restricts AI chip access.
+  China controls 91% of global rare earth refining; U.S. defense and Colorado
+  aerospace face supply risk.
+pubDate: '2026-12-25T02:52:15.828Z'
 section: national
 tags:
-  - rare-earths
   - china
-  - supply-chain
   - defense
-  - mining
+  - supply-chain
+  - colorado-aerospace
 perspectives:
   - label: Conservatives
     summary: >-
-      Support chip export controls but argue U.S. must immediately streamline
-      domestic rare earth mining permits and reduce environmental red tape to
-      break China dependency.
+      Chip restrictions without domestic rare earth capacity are strategically
+      incomplete; decades of outsourcing to China created this vulnerability.
   - label: The Left
     summary: >-
-      Likely to emphasize environmental concerns over rapid mining expansion and
-      advocate for international cooperation rather than unilateral supply-chain
-      decoupling.
+      Restricting advanced chips to China is necessary to protect U.S. AI and
+      military technology from adversarial use.
 sources:
   - title: >-
       China could turn US chip crackdown against America's own military by
@@ -41,12 +38,12 @@ draft: false
 ---
 # China Weaponizes Rare Earths as U.S. Tightens AI Chip Controls
 
-Congress's crackdown on advanced semiconductor exports to China is backfiring—Beijing now threatens to cut off rare earth elements that America's military depends on, and the U.S. has nowhere else to turn.
+Congress's push to restrict Chinese access to advanced U.S. semiconductors is backfiring—Beijing is now threatening to cut off rare earth exports that America's military and defense contractors depend on.
 
-China refines 91% of the world's rare earth magnets, according to *Fox News*, giving Beijing a stranglehold over U.S. defense production. The threat comes after lawmakers closed loopholes allowing AI chip sales to adversaries, a move conservatives and national security hawks supported. But the retaliation exposes a hard truth: America outsourced critical mineral processing decades ago, and no quick fix exists.
+China refines roughly 91% of the world's rare earth elements used in military-grade magnets, according to Fox News. After lawmakers closed loopholes allowing U.S. AI chips to reach Chinese hands, Beijing signaled it could retaliate by restricting rare earth shipments, potentially crippling American weapons systems, defense electronics, and critical infrastructure.
 
-For Colorado, this matters. The state sits atop rare earth deposits and has pushed domestic mining and processing capacity—efforts that face years of environmental review and permitting delays under current regulations. Republicans argue that if Washington is serious about supply-chain independence, it must streamline mining permits and accelerate domestic rare earth production now, not after China cuts us off.
+The standoff exposes a hard truth conservatives have long warned about: **you cannot contain a rival superpower without securing your own supply chains first.** Republicans argue that decades of outsourcing critical manufacturing to China left America strategically vulnerable. Tightening chip exports without simultaneously building domestic rare earth capacity is fighting with one hand tied.
 
-The Biden-era regulatory framework made domestic mining expensive and slow. Conservatives say the Trump administration should fast-track Colorado rare earth projects and reduce environmental red tape that keeps American resources locked in the ground while we beg China for magnets.
+Colorado's aerospace and defense contractors—from lockheed Martin to smaller suppliers along the Front Range—could face supply chain disruptions and higher costs if rare earth access tightens. Energy-sector companies also rely on rare earths for wind turbines and grid technology.
 
-Watch whether the administration moves to expedite Colorado rare earth mining permits or continues the regulatory status quo that leaves America dependent on Beijing.
+The Biden-era chip restrictions were well-intentioned but strategically incomplete. Watch whether the Trump administration moves to accelerate domestic rare earth mining and processing before Beijing's retaliation hits hard.
