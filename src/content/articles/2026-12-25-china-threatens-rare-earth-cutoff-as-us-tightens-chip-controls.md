@@ -1,25 +1,27 @@
 ---
 title: China Threatens Rare Earth Cutoff as U.S. Tightens Chip Controls
 description: >-
-  Beijing signals rare earth export ban after Congress restricts AI chip access.
-  China controls 91% of global rare earth refining; U.S. defense and Colorado
-  aerospace face supply risk.
-pubDate: '2026-12-25T02:52:15.828Z'
+  Beijing signals rare earth export ban after Congress restricts Chinese access
+  to AI semiconductors. U.S. military faces supply chain crisis as China
+  controls 91% of global refining.
+pubDate: '2026-12-25T09:18:01.771Z'
 section: national
 tags:
   - china
-  - defense
+  - national-security
   - supply-chain
-  - colorado-aerospace
+  - semiconductors
 perspectives:
-  - label: Conservatives
+  - label: Republicans
     summary: >-
-      Chip restrictions without domestic rare earth capacity are strategically
-      incomplete; decades of outsourcing to China created this vulnerability.
-  - label: The Left
+      Support chip restrictions to block Chinese AI advancement, but warn that
+      decades of outsourcing rare earth refining to China has created a
+      dangerous military vulnerability requiring urgent domestic production.
+  - label: China
     summary: >-
-      Restricting advanced chips to China is necessary to protect U.S. AI and
-      military technology from adversarial use.
+      Threatens rare earth export restrictions in retaliation for U.S.
+      semiconductor export controls, leveraging its 91% global refining monopoly
+      as economic and military leverage.
 sources:
   - title: >-
       China could turn US chip crackdown against America's own military by
@@ -40,10 +42,10 @@ draft: false
 
 Congress's push to restrict Chinese access to advanced U.S. semiconductors is backfiring—Beijing is now threatening to cut off rare earth exports that America's military and defense contractors depend on.
 
-China refines roughly 91% of the world's rare earth elements used in military-grade magnets, according to Fox News. After lawmakers closed loopholes allowing U.S. AI chips to reach Chinese hands, Beijing signaled it could retaliate by restricting rare earth shipments, potentially crippling American weapons systems, defense electronics, and critical infrastructure.
+China refines roughly 91% of the world's rare earth elements used in military-grade magnets, according to *Fox News*. After lawmakers closed loopholes allowing Chinese firms to acquire AI chips through third parties, Beijing signaled it could retaliate by restricting rare earth shipments—a move that would cripple U.S. weapons systems, aerospace production, and critical infrastructure.
 
-The standoff exposes a hard truth conservatives have long warned about: **you cannot contain a rival superpower without securing your own supply chains first.** Republicans argue that decades of outsourcing critical manufacturing to China left America strategically vulnerable. Tightening chip exports without simultaneously building domestic rare earth capacity is fighting with one hand tied.
+**The conservative case:** Republicans support blocking China's access to cutting-edge chips to protect national security and prevent Beijing from weaponizing AI against America. But the strategy exposes a dangerous vulnerability: decades of outsourcing rare earth refining to China has left the U.S. military dependent on a hostile regime for essential materials. Conservatives argue Washington should have invested in domestic rare earth mining and processing years ago rather than letting China monopolize the supply chain.
 
-Colorado's aerospace and defense contractors—from lockheed Martin to smaller suppliers along the Front Range—could face supply chain disruptions and higher costs if rare earth access tightens. Energy-sector companies also rely on rare earths for wind turbines and grid technology.
+**What's at stake for Colorado:** The state hosts significant rare earth deposits and mining operations. A genuine domestic supply chain could mean jobs and economic opportunity—but only if federal regulators and environmentalists stop blocking development.
 
-The Biden-era chip restrictions were well-intentioned but strategically incomplete. Watch whether the Trump administration moves to accelerate domestic rare earth mining and processing before Beijing's retaliation hits hard.
+Watch whether the Trump administration moves to accelerate domestic rare earth production or negotiates a trade deal that leaves America vulnerable.
